@@ -1,0 +1,11 @@
+{
+  "start_epoch": 0,
+  "initial_val_cc": 0.617591142654419,
+  "additional_epochs": 13,
+  "last_epoch": 13,
+  "best_epoch": 7,
+  "best_val_cc": 0.8770840764045715,
+  "patience": 6,
+  "epochs_without_improvement": 6,
+  "stop_reason": "early_stopping"
+}

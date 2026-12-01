@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Locally downloaded course resources, weights, and generated predictions.
+/DATA/
+/data/
+/metric.py
+/weights/
+*.pt
+*.pth
+/prediction.png
+
+# Keep only the two published artifacts from the reference training run.
+/runs/*
+!/runs/transalnet_dense_earlystop/
+/runs/transalnet_dense_earlystop/*
+!/runs/transalnet_dense_earlystop/curves.png
+!/runs/transalnet_dense_earlystop/training_summary.json
+
+# Course submissions are named with the student identifier.
+/SY*.pdf
+/SY*.docx
