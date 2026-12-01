@@ -1,0 +1,27 @@
+{
+  "architecture": "transalnet_dense",
+  "checkpoint": "runs/transalnet_dense_earlystop/best.pt",
+  "emd_grid_long_side": 32,
+  "emd_unit": "fraction of original image diagonal",
+  "ssim": "native, peak-normalized, data_range=1, Gaussian 11x11 sigma=1.5, population covariance",
+  "overall": {
+    "images": 400,
+    "valid_cc": 400,
+    "cc": 0.8774584332686861,
+    "kld": 0.2857468546367805,
+    "sim": 0.7408521780600468,
+    "emd": 0.032625255339524456,
+    "ssim": 0.7720897293496392
+  },
+  "subsets": {
+    "test": {
+      "images": 400,
+      "valid_cc": 400,
+      "cc": 0.8774584332686861,
+      "kld": 0.2857468546367805,
+      "sim": 0.7408521780600468,
+      "emd": 0.032625255339524456,
+      "ssim": 0.7720897293496392
+    }
+  }
+}
